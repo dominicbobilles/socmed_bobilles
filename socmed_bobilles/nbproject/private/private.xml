@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/models/load_profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/models/load_user_posts.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/models/logout_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/models/register_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/views/res/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/views/res/style.css</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/login.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/timeline.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_bobilles/models/load_all_post.php</file>
+        </group>
+    </open-files>
+</project-private>
